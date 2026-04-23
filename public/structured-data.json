@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Snet Learning Hub",
+  "description": "Comprehensive school management and e-learning platform for modern educational institutions",
+  "url": "https://snetlearninghub.site",
+  "applicationCategory": "EducationalApplication",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "150"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "Contact for pricing",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "SakaraTech Solutions",
+    "url": "https://snetlearninghub.site"
+  },
+  "creator": {
+    "@type": "Organization",
+    "name": "SakaraTech Solutions"
+  },
+  "featureList": [
+    "Student Management",
+    "Teacher Portal",
+    "Course Management",
+    "E-Learning & Quizzes",
+    "Payment Processing",
+    "Attendance Tracking",
+    "Performance Reports",
+    "Parent Communication",
+    "School Analytics"
+  ]
+}

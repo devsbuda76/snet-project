@@ -1,0 +1,36 @@
+# Robots.txt for Snet Learning Hub
+# https://snetlearninghub.site
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /learner/
+Disallow: /parent/
+Disallow: /teacher/
+Disallow: /*.json$
+Disallow: /api/
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /dist/
+Disallow: /.git/
+Disallow: /.env*
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+
+# Allow search engines to crawl sitemap
+Sitemap: https://snetlearninghub.site/sitemap.xml
+
+# Preferred user agent
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+
+# Block bad bots
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+Disallow: /
